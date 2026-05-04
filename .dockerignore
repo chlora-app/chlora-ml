@@ -1,0 +1,10 @@
+.env
+.git
+.idea/
+.vscode/
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+src/detector/models/*.pkl
+src/train/
