@@ -6,5 +6,7 @@ __pycache__
 *.pyc
 *.pyo
 .pytest_cache
-src/detector/models/*.pkl
-src/train/
+#src/detector/models/*.pkl
+src/train/eval.py
+src/train/iforest_analysis.ipynb
+src/train/lstm_train.py
