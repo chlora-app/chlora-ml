@@ -9,5 +9,9 @@ class DetectionRequest(BaseModel):
 
 
 class DetectionResponse(BaseModel):
-    is_anomaly: bool = False
-    score: float = 0.0
+    is_anomaly: bool
+    anomaly_score: float
+    anomaly_type: str | None = None
+    severity: str | None = None
+    detected_by: str = "isolation-forest"
+    model_version: str = "1.0"
