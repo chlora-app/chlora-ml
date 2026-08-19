@@ -1,0 +1,5 @@
+Model,TP,FP,FN,TN,Precision,Recall,F1-Score,Accuracy,FPR,FNR,PR-AUC,Fit Time (s),Inference Time Total (s),Inference Time per Sample (ms),Peak Memory Fit (MB),Peak Memory Predict (MB)
+Isolation Forest,900,861,399,4556,0.5111,0.6928,0.5882,0.8124,0.1589,0.3072,0.7198,n/a (model pretrained),0.0245,0.0036,0.0,0.65
+Local Outlier Factor,1225,3964,74,1453,0.2361,0.943,0.3776,0.3987,0.7318,0.057,0.8231,0.0858,0.0378,0.0056,24.48,4.47
+One-Class SVM,1278,3771,21,1646,0.2531,0.9838,0.4026,0.4354,0.6961,0.0162,0.9127,0.4181,0.1907,0.0284,1.3,0.22
+Elliptic Envelope,1008,320,291,5097,0.759,0.776,0.7674,0.909,0.0591,0.224,0.8684,3.6037,0.0008,0.0001,20.77,0.22
