@@ -13,6 +13,13 @@ dist/
 .venv/
 venv/
 
+# Data training/eval lokal (bukan bagian repo, punya tempat sendiri)
+src/train/dataset.csv
+src/train/eval.csv
+
+# Hasil benchmark mentah (numpy arrays) - hanya csv & md ringkasan yang dicommit
+src/train/output/*.npy
+
 # IDE
 .idea/
 .vscode/
